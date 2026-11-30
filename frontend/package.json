@@ -1,1 +1,15 @@
-{"scripts":{"build":"vite build"},"dependencies":{"@vitejs/plugin-react":"latest","react":"latest","react-dom":"latest","vite":"latest"},"devDependencies":{"playwright":"^1.65.1"}}
+{
+  "scripts": {
+    "build": "vite build",
+    "prebuild": "node --test questionTeachingContent.test.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
