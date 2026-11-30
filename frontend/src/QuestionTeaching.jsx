@@ -16,7 +16,7 @@ export default function QuestionTeaching({question,api,graded=false}){
  async function retry(){setError('');try{setCatalog((await api('/api/lessons?part='+encodeURIComponent(question.part))).lessons)}catch{setError('Teaching could not load. Your question is still here.')}}
  if(error)return <div className="question-teaching"><p role="status">{error}</p><button onClick={retry}>Retry teaching</button></div>;
  if(!catalog)return <p className="review-note" role="status">Finding concept teaching…</p>;
- if(!matches.length)return <p className="review-note">A guided lesson for this specific skill is not available yet. You can still use hints and review the explanation after answering.</p>;
+ if(!matches.length)return <p className="review-note">A longer guided lesson for this skill is not available yet. Question-specific support, when available, appears in Practice.</p>;
  return <div className="question-teaching">
   {!lesson?<><button ref={opener} className="teach-concept-button" onClick={()=>open(matches[0])} aria-expanded={false} aria-controls="question-teaching-panel">Teach me this concept</button><p className="review-note">Open related teaching without leaving this question. Help used before answering counts as supported practice.</p>{matches.length>1&&matches.slice(1).map(l=><button key={l.id} onClick={()=>open(l)}>Learn: {l.title}</button>)}</>:<section id="question-teaching-panel" className="teaching-panel learning" aria-labelledby="question-teaching-title">
    <div className="teaching-return"><span className="pill">Practice support · no lesson score</span><button onClick={close}>Back to my question</button></div>
