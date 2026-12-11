@@ -5,7 +5,7 @@ Last verified: 2026-12-11 against GitHub by Codex.
 ## Current state
 CMA Coach is a personal study app with React/mobile UI, FastAPI, SQLite/Postgres history, adaptive practice, cases, exam practice, and a guided-learning home.
 
-Content inventory: **408 reviewed standalone MCQs (293 Part 1 / 115 Part 2), 16 short MCQ cases with 34 subquestions, and 11 original guided lessons (8 Part 1 / 3 Part 2).** These counts are distinct; neither a question count nor a lesson completion establishes full syllabus mastery.
+Content inventory: **408 reviewed standalone MCQs (293 Part 1 / 115 Part 2), 17 cases (14 Part 1) with 34 short MCQ prompts and 46 written prompts, and 11 original guided lessons (8 Part 1 / 3 Part 2).** Inventory counts describe available material.
 
 ## Development since the November status baseline
 
@@ -19,7 +19,7 @@ David's actual readiness has not been assessed in this repository review. Use fr
 
 ## Completed
 - Reviewed bank audit and study-guide import, duplicate retirement, arithmetic validation, skill tagging, and CI.
-- 12 additional Part 1 case scenarios; these content counts describe the November inventory and exclude the newer written-case workflow.
+- The November baseline added 12 Part 1 case scenarios. #21 subsequently added written variants and a distinct special-order case.
 - Optional practice hints and teach-before-retest review (PR #12).
 - Reasoning-first flexible-budget workshop: a month-end story, a fully worked cost bridge, an ungraded live budget explorer, misconception-specific discussion, and a formula recap before calculation. Previous first-lesson history is preserved under its older revision; the revised path starts fresh. Reopening teaching during an independent check counts as assistance.
 - Guided lessons for flexible budgets, absorption/variable costing, special orders, working capital/cash conversion cycle, and NPV.
@@ -31,7 +31,7 @@ David's actual readiness has not been assessed in this repository review. Use fr
 - CI covers bank integrity, regressions, frontend build, browser flows/screenshots, and legacy Postgres migrations.
 
 ## Remaining / next milestone
-1. Try the five-lesson path with David, then improve the actual teaching friction before expanding it.
+1. Exercise the starter lessons, timed gate and formula recall using fresh material. Use observed teaching gaps to prioritize the next authored entries and workshops.
 2. Audit individual lettered IMA learning outcomes against question reasoning and depth. Tag matching is only candidate coverage; missing outcomes can exist in any tagged subtopic.
 3. Add substantive Corporate Finance and Professional Ethics content. Part 2 simulation still lacks 7 Corporate Finance and 6 Ethics questions just to form one weighted 100-question set; those minima are not sufficient learning breadth.
 4. Build integrated ~250-word cases and numeric/list/matching response formats. Treat the merged written-case practice as a starting point. Expanded CBQ formats and representative exam coverage remain open.
